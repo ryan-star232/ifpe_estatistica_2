@@ -1,7 +1,7 @@
 import streamlit as st
 from functions.plot import plot_history
 
-ticker = st.sidebar.text_input(
+ticker = st.text_input(
    'Ticker:', value = 'AAPL'
 )
 
